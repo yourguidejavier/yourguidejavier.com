@@ -3,8 +3,169 @@
   <url>
     <loc>https://yourguidejavier.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/"/>
-    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/?lang=es"/>
-    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/?lang=ca"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/about/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/about/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/about/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/about/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/about/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/about/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/about/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/recommendations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/recommendations/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/recommendations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/recommendations/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/recommendations/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/recommendations/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/recommendations/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/legal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/legal/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/legal/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/legal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/legal/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/legal/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/legal/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/legal/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/legal/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/legal/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/legal/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/blog/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/blog/sagrada-booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/sagrada-booking/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/blog/sagrada-booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/sagrada-booking/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/blog/sagrada-booking/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/sagrada-booking/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/sagrada-booking/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/blog/gaudi-house/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/gaudi-house/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/blog/gaudi-house/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/gaudi-house/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/blog/gaudi-house/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/gaudi-house/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/gaudi-house/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/blog/gothic-morning/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/gothic-morning/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/es/blog/gothic-morning/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/gothic-morning/"/>
+  </url>
+  <url>
+    <loc>https://yourguidejavier.com/ca/blog/gothic-morning/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://yourguidejavier.com/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://yourguidejavier.com/es/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="ca" href="https://yourguidejavier.com/ca/blog/gothic-morning/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://yourguidejavier.com/blog/gothic-morning/"/>
   </url>
 </urlset>
