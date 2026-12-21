@@ -1,3 +1,4 @@
+
 (function(){
   /* ---------- Measurement (GA4 / GTM / Plausible-ready) ----------
      Events are wired for every commercial click. To start collecting in
@@ -51,6 +52,13 @@
     });
   }
   setContactLinks();
+  var TITLE={en:document.title,
+    es:"Tours privados en Barcelona con Javier | Your Guide Javier",
+    ca:"Visites privades a Barcelona amb en Javier | Your Guide Javier"};
+  var metaDesc=document.querySelector('meta[name="description"]');
+  var DESC={en:metaDesc?metaDesc.getAttribute('content'):"",
+    es:"Tours privados por Barcelona con Javier Menéndez, guía oficial desde 2011. Barcelona Essentials: casco antiguo, Sagrada Familia y Park Güell en un día privado. Casas de Gaudí y Montserrat. Pide presupuesto.",
+    ca:"Visites privades per Barcelona amb en Javier Menéndez, guia oficial des del 2011. Barcelona Essentials: nucli antic, Sagrada Família i Park Güell en un dia privat. Cases de Gaudí i Montserrat. Demana pressupost."};
 
   // Commercial click events (delegated, so translated labels still track)
   document.addEventListener('click',function(e){
@@ -119,20 +127,22 @@
     return lines.join('\n');
   }
   function refresh(){
-    if(!wa||!mail)return;
     var t=buildText();
     wa.href=waLink(t);
     mail.href='mailto:'+MAIL+'?subject='+encodeURIComponent(STR[currentLang].subject+tour.value)+'&body='+encodeURIComponent(t);
   }
-  [name,date,people,tour,msg,hotel,needs,needsNote].forEach(function(el){if(!el)return;
-    el.addEventListener('input',refresh);el.addEventListener('change',refresh);
-  });
-  refresh();
+  if(name&&tour&&wa&&mail){
+    [name,date,people,tour,msg,hotel,needs,needsNote].forEach(function(el){
+      if(el){el.addEventListener('input',refresh);el.addEventListener('change',refresh);}
+    });
+    refresh();
+  }
 
   // Tour cards open WhatsApp with the tour prefilled (and preselect it in
   // the quote form too, in case the visitor prefers the form).
   document.querySelectorAll('.tour').forEach(function(card){
     card.addEventListener('click',function(e){
+      var dc=card.getAttribute('data-card'); if(dc==='sagrada'||dc==='civil-war'||dc==='batllo')return;
       if(e.target.closest('.pick')||window.innerWidth>900)return;
       var b=card.querySelector('.pick'); if(b)b.click();
     });
@@ -157,12 +167,10 @@
   if(sticky&&'IntersectionObserver' in window){
     var heroSeen=true,contactSeen=false;
     var updateSticky=function(){sticky.classList.toggle('is-hidden',heroSeen||contactSeen);};
-    var heroEl=document.querySelector('.hero'),contactEl=document.getElementById('contact');
-    if(heroEl)new IntersectionObserver(function(es){heroSeen=es[0].isIntersecting;updateSticky();},{threshold:.12}).observe(heroEl);else heroSeen=false;
-    if(contactEl)new IntersectionObserver(function(es){contactSeen=es[0].isIntersecting;updateSticky();},{threshold:.08}).observe(contactEl);
+    var heroEl=document.querySelector('.hero');if(heroEl)new IntersectionObserver(function(es){heroSeen=es[0].isIntersecting;updateSticky();},{threshold:.12}).observe(heroEl);
+    var contactEl=document.getElementById('contact');if(contactEl)new IntersectionObserver(function(es){contactSeen=es[0].isIntersecting;updateSticky();},{threshold:.08}).observe(contactEl);
     updateSticky();
   }
 
-  document.getElementById('year').textContent=new Date().getFullYear();
-
-  })();
+  var yearEl=document.getElementById('year');if(yearEl)yearEl.textContent=new Date().getFullYear();
+})();
