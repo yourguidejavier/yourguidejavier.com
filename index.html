@@ -187,7 +187,8 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
 .tours.two{grid-template-columns:repeat(2,1fr)}
 .tour{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column}
 .tour .ph{overflow:hidden;min-height:0}
-.tour .ph img{width:100%;height:150px;object-fit:cover}
+.tour .ph img{width:100%;height:215px;object-fit:cover}
+.tours.two .tour .ph img{height:250px}
 .tour .ph-split{display:grid;grid-template-columns:1fr 1fr;gap:3px}
 .tour .body{padding:18px 20px 20px;display:flex;flex-direction:column;flex:1}
 .tour h3{font-family:"Public Sans",system-ui,sans-serif;font-weight:800;letter-spacing:-.01em;line-height:1.25;font-size:20px;margin:0 0 7px}
@@ -255,7 +256,7 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
 /* recommendations */
 .recs{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .rec{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
-.rec img{width:100%;height:170px;object-fit:cover}
+.rec img{width:100%;height:200px;object-fit:cover}
 .rec .body{padding:20px}
 .rec h3{font-size:20px;margin:0 0 8px}
 .rec p{color:var(--muted);font-size:15px;margin:0}
@@ -281,6 +282,36 @@ header{position:sticky;top:0;z-index:50;background:color-mix(in srgb,var(--bg) 9
   .rec h3{margin:0;font-size:17.5px}
   .rec .go{margin-top:2px}
   .enjoyed{margin-bottom:38px}
+}
+
+/* photo framing: one focal point per photo, so the monument stays whole and
+   centred whatever shape the thumbnail is (wide on desktop, tall on phones).
+   Sagrada Família and the Cathedral anchor to the top so the cross on the
+   Tower of Jesus and the cathedral spire are never cropped off. */
+img[src$="sagrada.webp"]{object-position:54% 0%}
+img[src$="gothic.webp"]{object-position:52% 4%}
+img[src$="guell.webp"]{object-position:70% 50%}
+img[src$="civil-war.webp"]{object-position:85% 30%}
+img[src$="batllo.webp"]{object-position:42% 38%}
+img[src$="pedrera.webp"]{object-position:72% 18%}
+img[src$="colonia.webp"]{object-position:38% 45%}
+img[src$="montserrat.webp"]{object-position:35% 32%}
+img[src$="tarragona.webp"]{object-position:50% 68%}
+img[src$="pont-del-diable.webp"]{object-position:55% 50%}
+img[src$="restaurants.webp"]{object-position:68% 55%}
+img[src$="tapas.webp"]{object-position:42% 45%}
+img[src$="churros.webp"]{object-position:52% 55%}
+img[src$="flamenco.webp"]{object-position:78% 38%}
+img[src$="cocktails.webp"]{object-position:30% 58%}
+@media(max-width:900px){
+  /* taller photo block so the Essentials crop opens up on phones/tablets */
+  .fullday .ph{height:clamp(320px,58vw,500px)}
+  /* thumbnails fill the compact horizontal cards, taller desktop heights off */
+  .tour .ph img,.tours.two .tour .ph img,.tour .ph-split img{height:100%}
+}
+@media(min-width:621px) and (max-width:900px){
+  /* wider thumbs on tablets: landscape photos show far more of the scene */
+  .tour .ph{flex-basis:190px}
 }
 
 /* blog */
@@ -448,7 +479,7 @@ footer .legal-links a{text-decoration:underline;text-underline-offset:3px}
 
     <article class="fullday" data-card="full-day">
       <div class="ph">
-        <img loading="lazy" decoding="async" src="img/f792f15872.webp" alt="Sagrada Família, Barcelona, with the completed central tower and cross" style="object-position:center 10%">
+        <img loading="lazy" decoding="async" src="img/f792f15872.webp" alt="Sagrada Família, Barcelona, with the completed central tower and cross">
         <div class="ph-row">
           <img loading="lazy" decoding="async" src="img/ccaaa27b36.webp" alt="A Gothic Quarter street in Barcelona with the Cathedral beyond">
           <img loading="lazy" decoding="async" src="img/d020b2cea8.webp" alt="Park Güell mosaic terrace overlooking Barcelona">
@@ -476,7 +507,7 @@ footer .legal-links a{text-decoration:underline;text-underline-offset:3px}
     <h3 class="group-title group-specialities">My specialities</h3>
     <div class="tours two">
       <article class="tour" data-card="sagrada">
-        <div class="ph"><img loading="lazy" decoding="async" src="img/f792f15872.webp" alt="Sagrada Família, Barcelona, with the completed central tower and cross" style="object-position:center 10%"></div>
+        <div class="ph"><img loading="lazy" decoding="async" src="img/f792f15872.webp" alt="Sagrada Família, Barcelona, with the completed central tower and cross"></div>
         <div class="body">
           <h3>Sagrada Família</h3>
           <p class="desc">Inside and out: façades, column forest, stained-glass light, and why it’s still being built after more than a century.</p>
@@ -558,7 +589,7 @@ footer .legal-links a{text-decoration:underline;text-underline-offset:3px}
         </div>
       </article>
       <article class="tour" data-card="sitges">
-        <div class="ph ph-split"><img loading="lazy" decoding="async" src="img/d7d02448ea.webp" alt="Tarragona's Roman amphitheatre above the Mediterranean" style="object-position:center 72%"><img loading="lazy" decoding="async" src="img/8b18eea46e.webp" alt="Pont del Diable, the Roman aqueduct of Les Ferreres near Tarragona"></div>
+        <div class="ph ph-split"><img loading="lazy" decoding="async" src="img/d7d02448ea.webp" alt="Tarragona's Roman amphitheatre above the Mediterranean"><img loading="lazy" decoding="async" src="img/8b18eea46e.webp" alt="Pont del Diable, the Roman aqueduct of Les Ferreres near Tarragona"></div>
         <div class="body">
           <h3>Sitges &amp; Tarragona · Full Day</h3>
           <p class="desc">Whitewashed Sitges, then Roman Tarraco: amphitheatre by the sea, plus the Pont del Diable aqueduct in the pines on the way.</p>
@@ -806,7 +837,7 @@ footer .legal-links a{text-decoration:underline;text-underline-offset:3px}
         </div>
       </article>
       <article class="rec" data-rec="cocktails">
-        <img loading="lazy" decoding="async" src="img/4074671e61.webp" alt="Cocktails on the bar at a Barcelona cocktail bar in warm evening light" style="object-position:center 62%">
+        <img loading="lazy" decoding="async" src="img/4074671e61.webp" alt="Cocktails on the bar at a Barcelona cocktail bar in warm evening light">
         <div class="body">
           <h3>Cocktails, copas &amp; shisha</h3>
           <p>For after dinner: classic cocktail bars, neighbourhood terraces for a copa, and relaxed spots to end the night without a queue and a cover charge.</p>
