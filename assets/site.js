@@ -35,8 +35,8 @@
   var currentLang=document.documentElement.lang||'en';
   var STR={
     en:{readMore:"Read more →",showLess:"Show less ↑",intro:"Hi Javier! I'd like a quote for a private tour in Barcelona.",tourMsg:"Hi Javier, we're interested in your {tour}. Date: … People: …",fullDay:"Barcelona Essentials: Old Town, Sagrada Família & Park Güell",name:"Name",tour:"Tour",date:"Date",group:"Group",locale:"en-GB",subject:"Private tour quote — ",hotel:"Hotel / area",needs:"Children / reduced mobility",recMsg:"Hi Javier, I'm visiting Barcelona on [date], could you send me your recommendations?"},
-    es:{readMore:"Leer más →",showLess:"Mostrar menos ↑",intro:"¡Hola, Javier! Quisiera un presupuesto para un tour privado en Barcelona.",tourMsg:"Hola, Javier. Nos interesa tu tour «{tour}». Fecha: … Personas: …",fullDay:"Barcelona Essentials: casco antiguo, Sagrada Familia y Park Güell",name:"Nombre",tour:"Tour",date:"Fecha",group:"Grupo",locale:"es-ES",subject:"Presupuesto tour privado — ",hotel:"Hotel / zona",needs:"Niños / movilidad reducida",recMsg:"Hola, Javier. Visito Barcelona el [fecha], ¿me envías tus recomendaciones?"},
-    ca:{readMore:"Llegeix-ne més →",showLess:"Mostra'n menys ↑",intro:"Hola, Javier! Voldria un pressupost per a una visita privada a Barcelona.",tourMsg:"Hola, Javier. Ens interessa la visita «{tour}». Data: … Persones: …",fullDay:"Barcelona Essentials: nucli antic, Sagrada Família i Park Güell",name:"Nom",tour:"Visita",date:"Data",group:"Grup",locale:"ca-ES",subject:"Pressupost visita privada — ",hotel:"Hotel / zona",needs:"Infants / mobilitat reduïda",recMsg:"Hola, Javier. Visito Barcelona el [data], m'envies les teves recomanacions?"}
+    es:{readMore:"Leer más →",showLess:"Mostrar menos ↑",intro:"¡Hola, Javier! Quisiera un presupuesto para un tour privado en Barcelona.",tourMsg:"Hola, Javier. Nos interesa tu tour «{tour}». Fecha: … Personas: …",fullDay:"Barcelona Essentials: Barrio Gótico, Sagrada Familia y Park Güell",name:"Nombre",tour:"Tour",date:"Fecha",group:"Grupo",locale:"es-ES",subject:"Presupuesto tour privado — ",hotel:"Hotel / zona",needs:"Niños / movilidad reducida",recMsg:"Hola, Javier. Visito Barcelona el [fecha], ¿me envías tus recomendaciones?"},
+    ca:{readMore:"Llegeix-ne més →",showLess:"Mostra'n menys ↑",intro:"Hola, Javier! Voldria un pressupost per a una visita privada a Barcelona.",tourMsg:"Hola, Javier. Ens interessa la visita «{tour}». Data: … Persones: …",fullDay:"Barcelona Essentials: Barri Gòtic, Sagrada Família i Park Güell",name:"Nom",tour:"Visita",date:"Data",group:"Grup",locale:"ca-ES",subject:"Pressupost visita privada — ",hotel:"Hotel / zona",needs:"Infants / mobilitat reduïda",recMsg:"Hola, Javier. Visito Barcelona el [data], m'envies les teves recomanacions?"}
   };
   // Contact details live only behind the buttons: they are assembled here,
   // never printed as visible text or as plain links for bots to harvest.
@@ -57,8 +57,8 @@
     ca:"Visites privades a Barcelona amb en Javier | Your Guide Javier"};
   var metaDesc=document.querySelector('meta[name="description"]');
   var DESC={en:metaDesc?metaDesc.getAttribute('content'):"",
-    es:"Tours privados por Barcelona con Javier Menéndez, guía oficial desde 2011. Barcelona Essentials: casco antiguo, Sagrada Familia y Park Güell en un día privado. Casas de Gaudí y Montserrat. Pide presupuesto.",
-    ca:"Visites privades per Barcelona amb en Javier Menéndez, guia oficial des del 2011. Barcelona Essentials: nucli antic, Sagrada Família i Park Güell en un dia privat. Cases de Gaudí i Montserrat. Demana pressupost."};
+    es:"Tours privados por Barcelona con Javier Menéndez, guía oficial desde 2011. Barcelona Essentials: Barrio Gótico, Sagrada Familia y Park Güell en un día privado. Casas de Gaudí y Montserrat. Pide presupuesto.",
+    ca:"Visites privades per Barcelona amb en Javier Menéndez, guia oficial des del 2011. Barcelona Essentials: Barri Gòtic, Sagrada Família i Park Güell en un dia privat. Cases de Gaudí i Montserrat. Demana pressupost."};
 
   // Commercial click events (delegated, so translated labels still track)
   document.addEventListener('click',function(e){
